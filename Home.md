@@ -1,3 +1,2 @@
 # Testing Documentation
-## Header 2
-Testing
+### This is header 3
